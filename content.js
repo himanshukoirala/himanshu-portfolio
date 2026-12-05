@@ -200,6 +200,34 @@ window.PORTFOLIO = {
       visual: { tone: "olive", tag: "ON CAMERA", title: "NUTR", sub: "ATOLOGY", caption: "SELF-DIRECTED · 2026" },
       poster: "assets/nutratology-poster.jpg",
       note: "The year shown is the file's own creation timestamp. The piece is published as self-directed personal work; any brand relationship is not established."
+    },
+    {
+      id: "the-culinary-explorer",
+      number: "09",
+      title: "The Culinary Explorer",
+      type: "Culinary segment · host & producer",
+      year: "Oct 2024",
+      status: "Episode 4 + Research pack",
+      pending: true,
+      summary: "An on-location culinary series exploring local food spots in downtown Kitchener — pairing Episode 4 (hosted on camera at Big D’s Hot Chicken) with an October 2024 research and production pack prepared for Bombay Hot Pot.",
+      role: "On-camera host and producer. The supplied Episode 4 cut credits Himanshu Koirala on-screen as host, while the Bombay Hot Pot research pack credits him as producer and host alongside co-authors Kamaldeep and Tiamiyu.",
+      stages: {
+        pre: "Research pack dated 6 October 2024 outlining the Bombay Hot Pot segment focus, suggested intro, interview questions for Karan and Sushil Deuba, B-roll shot list, lower-third notes and dish factoids.",
+        production: "On-location exterior stand-ups in downtown Kitchener with lavalier audio, counter interaction and dish tasting coverage for Episode 4 at Big D’s Hot Chicken.",
+        post: "Edited Episode 4 cut (2 min 30 sec, v3) combining exterior hosting, lower-third graphics, menu and food B-roll and tasting commentary."
+      },
+      output: "A 2 min 30 sec Episode 4 cut (v3) and a segment research pack covering guest subjects, questions and B-roll planning.",
+      media: [
+        { label: "Episode 4 — Big D’s Hot Chicken (v3)", src: "assets/culinary-explorer-ep4.mp4", type: "video/mp4", poster: "assets/culinary-explorer-poster.jpg" }
+      ],
+      stills: [
+        { label: "Counter interaction — Big D’s Hot Chicken", src: "assets/culinary-explorer-poster.jpg" },
+        { label: "Exterior host stand-up", src: "assets/culinary-explorer-host.jpg" },
+        { label: "Dish close-up B-roll", src: "assets/culinary-explorer-dish.jpg" }
+      ],
+      visual: { tone: "crimson", tag: "HOST & PRODUCER", title: "CULINARY", sub: "EXPLORER", caption: "EPISODE 4 · RESEARCH PACK" },
+      poster: "assets/culinary-explorer-poster.jpg",
+      note: "The supplied Episode 4 edit was filmed at Big D’s Hot Chicken and carries a 'CC · The Culinary Explorer' lower third, while the supplied research pack (Koirala, Kamaldeep & Tiamiyu) plans a segment for Bombay Hot Pot. Series credits and public release permissions are pending confirmation."
     }
   ],
   stages: [

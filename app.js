@@ -30,7 +30,9 @@
       case "discovery":
         return "project-card--schedule";
       case "nutratology":
-        return "project-card--vertical";
+        return "project-card--portrait";
+      case "the-culinary-explorer":
+        return "project-card--wide";
       default:
         return "project-card--standard";
     }
